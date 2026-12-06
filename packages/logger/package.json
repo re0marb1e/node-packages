@@ -1,5 +1,5 @@
 {
-  "name": "@node-packages/logger",
+  "name": "@libraries/logger",
   "version": "0.1.0",
   "private": true,
   "type": "module",
