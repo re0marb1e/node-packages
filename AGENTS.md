@@ -6,14 +6,14 @@
 
 给其它 TypeScript 仓共用的 pnpm 包。工作区只挂 `packages/*`。
 
-- `@re0marb1e/logger`：`createLogger` 不读 env。调用方传入 `level`、`nodeEnv`、`service`、`env`、`release`。`development` 时 pretty，base 只有 `module: app`。其余 JSON，带 `service` / `env` / `release` / `module`。`child({ module })` 只改这条子 logger 的 `module`
+- `@node-packages/logger`：`createLogger` 不读 env。调用方传入 `level`、`nodeEnv`、`service`、`env`、`release`。`development` 时 pretty，base 只有 `module: app`。其余 JSON，带 `service` / `env` / `release` / `module`。`child({ module })` 只改这条子 logger 的 `module`
 - 使用方自己持有进程单例、`LOG_SERVICE` 和 `LOG_MODULES`
 
 ## 项目结构
 
 ```text
 node-packages/
-└── packages/logger/          # @re0marb1e/logger
+└── packages/logger/          # @node-packages/logger
     └── src/index.ts          # createLogger；不读 env
 ```
 
@@ -24,7 +24,7 @@ node-packages/
 | `pnpm install` | 装依赖 |
 | `pnpm typecheck` / `pnpm lint` | 静态检查 |
 | `pnpm test` | 递归跑各包测试 |
-| `pnpm --filter @re0marb1e/logger build` | 产出 `packages/logger/dist` |
+| `pnpm --filter @node-packages/logger build` | 产出 `packages/logger/dist` |
 
 ## 关键约定
 

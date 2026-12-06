@@ -1,5 +1,5 @@
 {
-  "name": "@re0marb1e/logger",
+  "name": "@node-packages/logger",
   "version": "0.1.0",
   "private": true,
   "type": "module",
