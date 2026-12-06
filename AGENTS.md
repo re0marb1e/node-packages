@@ -30,6 +30,6 @@ node-packages/
 
 - **logger 不读 env**：`packages/logger` 不读 `process.env`。进程单例和 `LOG_SERVICE` 留在使用方。
 - **安装时编译**：`packages/logger` 的 tsconfig 自带编译选项，不引用仓库根。`prepare` 跑 `tsc -p tsconfig.build.json`，产出 `dist`。git 依赖只取出这个目录。
-- **版本**：`package.json` 的 `version` 与 tag 同号，`0.1.0` 对应 `v0.1.0`。tag 打出后不移动。
+- **版本**：每个包单独打 tag，前缀是包目录名。`packages/logger` 的 `0.1.0` 对应 `logger@0.1.0`。tag 打出后不移动。
 - **提交说明**：Conventional Commits。`commitlint` 使用 `@commitlint/config-conventional`。
 - **内容改动分级**：说明书要你明确同意才改，底座先想清楚，业务可直接改。名单见 [`.claude/rules/edit-policy.md`](.claude/rules/edit-policy.md)。
