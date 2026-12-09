@@ -2,6 +2,7 @@
  * @file createLogger 的 base
  * @description development 只有 module。其余带 service / env / release / module。
  */
+
 import { describe, expect, it } from 'vitest';
 import { createLogger, loggerOptions } from './index.js';
 

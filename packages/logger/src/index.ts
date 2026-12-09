@@ -4,6 +4,7 @@
  * 其余 JSON，带 `service` / `env` / `release` / `module`。
  * `child({ module })` 盖掉 base 里的 `module`。
  */
+
 import { pino, type Logger as PinoLogger, type LoggerOptions } from 'pino';
 
 /** 调用方传入的 logger。形状按 pino 对齐，pino 实例可以直接传入。 */
