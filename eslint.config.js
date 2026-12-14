@@ -52,6 +52,13 @@ export default defineConfig(
   },
 
   {
+    files: ['.codex/hooks/**/*.mjs'],
+    languageOptions: {
+      globals: globals.node,
+    },
+  },
+
+  {
     files: ['**/*.{ts,tsx}'],
     plugins: { '@typescript-eslint': tseslint.plugin },
     rules: {
