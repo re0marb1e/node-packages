@@ -46,10 +46,7 @@ function matchedPatchRules(command) {
 
 function sessionMarker(file) {
   const key = JSON.stringify([root, input.session_id, input.agent_id, file]);
-  return join(
-    tmpdir(),
-    `codex-node-packages-rules-${createHash('sha256').update(key).digest('hex')}`,
-  );
+  return join(tmpdir(), `codex-rules-${createHash('sha256').update(key).digest('hex')}`);
 }
 
 function claim(file) {
